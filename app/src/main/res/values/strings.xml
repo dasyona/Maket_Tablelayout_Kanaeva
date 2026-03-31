@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Maket_TableLayOut_Kanaeva</string>
+    <string name="log">Логин</string>
+    <string name="mail">Email</string>
+    <string name="vvod">Войти</string>
+    <string name="vvod_log">Введите логин</string>
+    <string name="vvod_mail">Введите почту</string>
+</resources>
